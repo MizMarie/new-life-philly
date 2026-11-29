@@ -1,5 +1,5 @@
 # Task roadmap
 
-- [x] Save the 10 uploaded church photos in src/assets and wire each requested placement with its alt text and crop.
-- [x] Add the subtle teal wash to scene photos only, excluding headshots and logos.
-- [x] Verify desktop and mobile rendering, links and layout stability, then commit the changes.
+- [x] Add the four remaining church photos with their requested alt text and crops.
+- [x] Update the ministry photo comment without changing visible copy.
+- [x] Verify the ministry cards and team banner on desktop and mobile, then commit.

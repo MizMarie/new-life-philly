@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import heroImg from "@/assets/leadership-hero.jpg";
+import heroImg from "@/assets/spot15-team-banner.jpg";
 import allisonWanaselija from "@/assets/allison-wanaselija.jpg";
 import deaconBrianMast from "@/assets/deacon-brian-mast.jpg";
 import deaconEuniceKalbach from "@/assets/deacon-eunice-kalbach.jpg";
@@ -208,8 +208,8 @@ function LeadershipPage() {
       <section className="relative flex h-[55vh] min-h-[320px] max-h-[580px] items-center justify-center overflow-hidden bg-mist">
         <img
           src={heroImg}
-          alt="Pastor Tim with his arm around the shoulder of another man"
-          className="absolute inset-0 h-full w-full object-cover object-[35%_25%] md:object-[38%_25%]"
+          alt="A man raising his hand in worship with the congregation"
+          className="absolute inset-0 h-full w-full object-cover object-[30%_30%] md:object-[50%_30%]"
           width={1600}
           height={1219}
         />

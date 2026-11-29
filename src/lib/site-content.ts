@@ -5,9 +5,9 @@ import storyImg from "@/assets/nlp-story.jpg";
 import guideImg from "@/assets/nlp-guide.jpg";
 import kidsImg from "@/assets/spot10-kids.jpg";
 import youthImg from "@/assets/spot11-youth.jpg";
-import youngAdultsImg from "@/assets/ministry-4.png.asset.json";
-import womenImg from "@/assets/ministry-5.png.asset.json";
-import menImg from "@/assets/ministry-6.png.asset.json";
+import youngAdultsImg from "@/assets/spot12-young-adults.jpg";
+import womenImg from "@/assets/spot13-women.jpg";
+import menImg from "@/assets/spot14-men.jpg";
 
 /** Set to false when the site is ready for public search indexing. */
 export const IS_STAGING_PREVIEW = true;
@@ -53,7 +53,7 @@ export const RESOURCE_LINKS = [
   { label: "To host an event here", href: BUILDING_REQUEST_URL },
 ];
 
-/** Ministries — drafted copy and placeholder photos until real ones arrive. */
+/** Ministry photos and Church Center links. */
 export const MINISTRIES = [
   {
     id: "kids",
@@ -81,8 +81,8 @@ export const MINISTRIES = [
     label: "People my age",
     ages: "College & twenties",
     url: "https://newlifephilly.churchcenter.com/groups/fellowship-groups/young-adults",
-    img: youngAdultsImg.url,
-    alt: "Green line-art icon of a campfire on a navy background",
+    img: youngAdultsImg,
+    alt: "Young adults gathered outdoors under the trees at a retreat",
     body: "For students, workers, and everyone figuring out what's next.",
   },
   {
@@ -91,8 +91,8 @@ export const MINISTRIES = [
     label: "Sisters to walk with",
     ages: "All seasons of life",
     url: "https://newlifephilly.churchcenter.com/pages/womens-ministry",
-    img: womenImg.url,
-    alt: "Green line-art icon of a coffee mug on a navy background",
+    img: womenImg,
+    alt: "Five women of different ages smiling together at a Christmas gathering",
     body: "Brunches, fireside evenings in homes, and Bible study over coffee. Women of every age and stage.",
   },
   {
@@ -101,8 +101,8 @@ export const MINISTRIES = [
     label: "Brothers who show up",
     ages: "All ages",
     url: "https://newlifephilly.churchcenter.com/groups/fellowship-groups/men-s-ministry",
-    img: menImg.url,
-    alt: "Green line-art icon of a barbecue grill on a navy background",
+    img: menImg,
+    alt: "Two men smiling while serving food at a church event",
     body: "Soccer, pickup baseball, retreats, and time in the Word together. Men of every age.",
   },
 ];
