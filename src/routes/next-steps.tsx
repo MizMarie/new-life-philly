@@ -3,9 +3,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { BrushstrokeAccent } from "@/components/BrushstrokeAccent";
+import { ScenePhotoTint } from "@/components/ScenePhotoTint";
 import { CALENDAR_URL, GROUPS_URL, MINISTRIES, RESOURCE_LINKS } from "@/lib/site-content";
-import groupsImg from "@/assets/ministry-1.png.asset.json";
-import eventsImg from "@/assets/nlp-guide.jpg";
+import groupsImg from "@/assets/spot09-life-groups.jpg";
+import eventsImg from "@/assets/spot08-next-events.jpg";
 import { useReveal } from "@/hooks/use-reveal";
 import { abs, breadcrumbJsonLd } from "@/lib/seo";
 
@@ -103,15 +104,16 @@ function NextStepsPage() {
               data-reveal
               className={`${CARD} lg:col-span-6`}
             >
-              <div className="h-[210px] lg:h-[320px]">
+              <div className="relative h-[210px] lg:h-[320px]">
                 <img
                   src={eventsImg}
-                  alt="Church members together at a New Life Philly event"
-                  className="h-full w-full object-cover"
+                  alt="People of all ages filling their plates at a church dinner"
+                  className="h-full w-full object-cover object-[50%_30%]"
                   loading="lazy"
                   width={1200}
                   height={800}
                 />
+                <ScenePhotoTint />
               </div>
               <div className="flex flex-1 flex-col px-[26px] pt-7 pb-[30px]">
                 <h3 className="m-0 font-display text-[26px] font-bold tracking-tight text-navy">
@@ -136,15 +138,16 @@ function NextStepsPage() {
               data-reveal
               className={`${CARD} lg:col-span-3`}
             >
-              <div className="h-[210px]">
+              <div className="relative h-[210px]">
                 <img
-                  src={groupsImg.url}
-                  alt="Green line-art icon of two speech bubbles on a navy background"
-                  className="h-full w-full object-cover"
+                  src={groupsImg}
+                  alt="A Life Group of kids and adults sharing a meal around a backyard fire pit"
+                  className="h-full w-full object-cover object-[50%_35%]"
                   loading="lazy"
                   width={1200}
                   height={800}
                 />
+                <ScenePhotoTint />
               </div>
               <div className="flex flex-1 flex-col px-[26px] pt-7 pb-[30px]">
                 <div className="eyebrow mb-2.5 text-olive-dark">People to do life with</div>
@@ -171,15 +174,16 @@ function NextStepsPage() {
                 data-reveal
                 className={`${CARD} lg:col-span-3`}
               >
-                <div className="h-[210px]">
+                <div className="relative h-[210px]">
                   <img
                     src={m.img}
                     alt={m.alt}
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover object-[50%_35%]"
                     loading="lazy"
                     width={1200}
                     height={800}
                   />
+                  <ScenePhotoTint />
                 </div>
                 <div className="flex flex-1 flex-col px-[26px] pt-7 pb-[30px]">
                   <div className="eyebrow mb-2.5 text-olive-dark">{m.label}</div>

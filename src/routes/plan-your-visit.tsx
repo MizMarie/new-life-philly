@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import guideImg from "@/assets/nlp-guide.jpg";
+import guideImg from "@/assets/spot07-visit-welcome.jpg";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ScenePhotoTint } from "@/components/ScenePhotoTint";
 import { BrushstrokeAccent } from "@/components/BrushstrokeAccent";
 import {
   Accordion,
@@ -159,12 +160,13 @@ function PlanYourVisitPage() {
             <div className="relative overflow-hidden rounded-[22px] shadow-[0_26px_60px_color-mix(in_oklab,var(--navy)_18%,transparent)]">
               <img
                 src={guideImg}
-                alt="Two people in a warm, close conversation"
-                className="h-[400px] w-full object-cover md:h-[520px]"
+                alt="Two New Life volunteers in aprons smiling behind a table of cookies"
+                className="h-[400px] w-full object-cover object-[50%_15%] md:h-[520px]"
                 loading="lazy"
                 width={1100}
                 height={1300}
               />
+              <ScenePhotoTint />
             </div>
           </div>
         </div>

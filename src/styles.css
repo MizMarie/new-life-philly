@@ -85,6 +85,7 @@
   --color-body: var(--body);
   --color-body-soft: var(--body-soft);
   --color-body-faint: var(--body-faint);
+  --color-scene-photo-tint: var(--scene-photo-tint);
   --font-display: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
@@ -107,6 +108,7 @@
   --body: oklch(0.3820 0.0200 247.23);
   --body-soft: oklch(0.4437 0.0200 247.23);
   --body-faint: oklch(0.5009 0.0180 247.23);
+  --scene-photo-tint: #B6EEEE;
 
   --background: oklch(1 0 0);
   --foreground: oklch(0.129 0.042 264.695);

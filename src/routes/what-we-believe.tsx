@@ -4,6 +4,7 @@ import heroImg from "@/assets/wwb-hero.jpg";
 
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ScenePhotoTint } from "@/components/ScenePhotoTint";
 import { useReveal } from "@/hooks/use-reveal";
 import { abs, breadcrumbJsonLd } from "@/lib/seo";
 
@@ -156,6 +157,7 @@ function WhatWeBelievePage() {
           width={1600}
           height={1066}
         />
+        <ScenePhotoTint />
         <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/60 to-navy/40" />
         <div className="relative z-10 mx-auto max-w-[1240px] px-5 text-center md:px-8">
           <h1 className="m-0 font-display text-[clamp(36px,5vw,64px)] leading-[1.05] font-extrabold tracking-[-0.02em] text-white">

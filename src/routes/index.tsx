@@ -4,10 +4,11 @@ import { cn } from "@/lib/utils";
 import heroImg from "@/assets/homepage-hero.jpg.asset.json";
 
 const HERO_IMG = heroImg.url;
-import problemImg from "@/assets/nlp-problem.jpg";
-import guideImg from "@/assets/nlp-guide.jpg";
+import problemImg from "@/assets/spot02-home-searching.jpg";
+import guideImg from "@/assets/spot03-home-prayer.jpg";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ScenePhotoTint } from "@/components/ScenePhotoTint";
 import {
   ADDRESS_1,
   CALENDAR_URL,
@@ -64,6 +65,7 @@ function Home() {
             width={1200}
             height={1500}
           />
+          <ScenePhotoTint />
         </div>
         <div
           aria-hidden="true"
@@ -170,12 +172,13 @@ function Home() {
           >
             <img
               src={problemImg}
-              alt="A person sitting quietly by a window, deep in thought"
+              alt="A woman praying quietly during Sunday worship"
               className="h-[320px] w-full object-cover md:h-[440px]"
               loading="lazy"
               width={1200}
               height={900}
             />
+            <ScenePhotoTint />
           </div>
         </div>
       </section>
@@ -210,12 +213,13 @@ function Home() {
             <div className="relative overflow-hidden rounded-[22px] shadow-[0_26px_60px_color-mix(in_oklab,var(--navy)_18%,transparent)]">
               <img
                 src={guideImg}
-                alt="Two people in a warm, close conversation"
+                alt="Two men praying together, one with his hand on the other's shoulder"
                 className="h-[400px] w-full object-cover md:h-[520px]"
                 loading="lazy"
                 width={1100}
                 height={1300}
               />
+              <ScenePhotoTint />
             </div>
           </div>
         </div>
@@ -250,11 +254,12 @@ function Home() {
                     <img
                       src={step.img}
                       alt={step.alt}
-                      className="block w-full aspect-[3/2] object-cover md:aspect-[5/4]"
+                      className="block w-full aspect-[3/2] object-cover object-[50%_40%] md:aspect-[5/4]"
                       loading="lazy"
                       width={1200}
                       height={800}
                     />
+                    <ScenePhotoTint />
                   </div>
                   <div className="flex flex-1 flex-col p-10">
                     <h3 className="m-0 font-display text-[24px] font-bold tracking-tight text-navy">
@@ -287,11 +292,12 @@ function Home() {
                     <img
                       src={step.img}
                       alt={step.alt}
-                      className="block w-full aspect-[3/2] object-cover md:aspect-[10/3]"
+                      className="block w-full aspect-[3/2] object-cover object-[50%_15%] md:aspect-[10/3]"
                       loading="lazy"
                       width={1200}
                       height={800}
                     />
+                    <ScenePhotoTint />
                   </div>
                   <div className="flex flex-1 flex-col p-10">
                     <h3 className="m-0 font-display text-[22px] font-bold tracking-tight text-navy">

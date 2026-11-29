@@ -1,10 +1,10 @@
-import step1Img from "@/assets/nlp-step1.jpg";
-import step2Img from "@/assets/nlp-step2.jpg";
-import step3Img from "@/assets/nlp-step3.jpg";
+import step1Img from "@/assets/spot04-home-gather.jpg";
+import step2Img from "@/assets/spot05-home-connect.jpg";
+import step3Img from "@/assets/spot06-home-serve.jpg";
 import storyImg from "@/assets/nlp-story.jpg";
 import guideImg from "@/assets/nlp-guide.jpg";
-import kidsImg from "@/assets/ministry-2.png.asset.json";
-import youthImg from "@/assets/ministry-3.png.asset.json";
+import kidsImg from "@/assets/spot10-kids.jpg";
+import youthImg from "@/assets/spot11-youth.jpg";
 import youngAdultsImg from "@/assets/ministry-4.png.asset.json";
 import womenImg from "@/assets/ministry-5.png.asset.json";
 import menImg from "@/assets/ministry-6.png.asset.json";
@@ -61,8 +61,8 @@ export const MINISTRIES = [
     label: "A place for my kids",
     ages: "Ages 1 through 5th grade",
     url: "https://newlifephilly.churchcenter.com/pages/new-life-kids",
-    img: kidsImg.url,
-    alt: "Green line-art icon of crayons and blocks on a navy background",
+    img: kidsImg,
+    alt: "Kids laughing and playing a game with a leader in the gym",
     body: "Sunday mornings, kids have their own space with people who know their names. Ages 1 through 5th grade.",
   },
   {
@@ -71,8 +71,8 @@ export const MINISTRIES = [
     label: "A place for my teen",
     ages: "Middle and high school",
     url: "https://newlifephilly.churchcenter.com/groups/fellowship-groups/youth-ministry",
-    img: youthImg.url,
-    alt: "Green line-art icon of a basketball on a navy background",
+    img: youthImg,
+    alt: "Teens playing volleyball in the church gym",
     body: "Honest conversation, real friendships, and room to ask the hard questions. Middle and high school.",
   },
   {
@@ -150,7 +150,7 @@ export const STEPS = [
   {
     n: "1",
     img: step1Img,
-    alt: "People greeting each other as they arrive for a Sunday gathering",
+    alt: "People of all ages greeting each other in the sanctuary on a Sunday",
     title: "Real People Gather",
     body: "Sundays at 10am. You're welcome here.",
     cta: "Plan a Visit →",
@@ -159,7 +159,7 @@ export const STEPS = [
   {
     n: "2",
     img: step2Img,
-    alt: "A small group laughing together around a table",
+    alt: "Friends laughing together over elote at a church gathering",
     title: "Real Love Connects",
     body: "Find your people. Groups for every age.",
     cta: "Find Your People →",
@@ -168,7 +168,7 @@ export const STEPS = [
   {
     n: "3",
     img: step3Img,
-    alt: "Volunteers sorting donation boxes on a Philadelphia street",
+    alt: "Volunteers with rakes and shovels at a Keep 5th Clean neighborhood cleanup",
     title: "Real Hope Acts",
     body: "Serve your neighbors. Use what you've got.",
     cta: "See Ways to Serve →",
