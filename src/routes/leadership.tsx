@@ -62,7 +62,7 @@ const TEAM: TeamMember[] = [
   {
     id: "tim-bathurst",
     name: "Tim Bathurst",
-    title: "Pastor of Spiritual Formation",
+    title: "Pastor",
     photo: timBathurstStaff,
     qa: [
       {
@@ -166,6 +166,9 @@ const TEAM: TeamMember[] = [
       },
     ],
   },
+  { id: "kike-olayinka", name: "Kike Olayinka", title: "Bookkeeper", qa: [] },
+  { id: "caterina-marrero", name: "Caterina Marrero", title: "Admin On-Site Support", qa: [] },
+  { id: "marie-whitehead", name: "Marie Whitehead", title: "Admin Remote Support", qa: [] },
 ];
 
 function NameCard({
@@ -245,7 +248,7 @@ function LeadershipPage() {
             </p>
             <div className="mt-10 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4">
               {[
-                { name: "Tim Bathurst", photoUrl: elderTimBathurst, role: "Elder, Pastor of Spiritual Formation" },
+                { name: "Tim Bathurst", photoUrl: elderTimBathurst, role: "Elder, Pastor" },
                 { name: "Mike Del Vecchio", photoUrl: elderMikeDelVecchio, role: "Elder" },
                 { name: "Jose Negron", photoUrl: elderJoseNegron, role: "Elder" },
                 { name: "Jed Trott", photoUrl: elderJedTrott, role: "Elder" },
@@ -307,7 +310,7 @@ function LeadershipPage() {
             <p className="mx-auto mt-5 max-w-[820px] text-center text-[18px] leading-[1.7] text-body">
               Church members who advise the Session. They don't hold governing authority.
             </p>
-            <div className="mt-10 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4">
+            <ul className="mx-auto mt-8 flex max-w-[820px] list-none flex-wrap justify-center gap-x-10 gap-y-3 p-0 text-center text-[18px] leading-[1.55] font-semibold text-navy">
               {[
                 "Pam Bryan",
                 "Nes Espinosa",
@@ -315,9 +318,9 @@ function LeadershipPage() {
                 "Marissa Morales",
                 "Dan Schafhauser",
               ].map((name) => (
-                <NameCard key={name} name={name} />
+                <li key={name}>{name}</li>
               ))}
-            </div>
+            </ul>
           </div>
         </div>
       </section>
