@@ -15,6 +15,7 @@ export const IS_STAGING_PREVIEW = true;
 export const GIVE_URL = "https://newlifephilly.churchcenter.com/giving";
 export const PRAYER_URL = "https://newlifephilly.churchcenter.com/people/forms/382423";
 export const CHURCH_CENTER_URL = "https://newlifephilly.churchcenter.com/home";
+export const ANNOUNCEMENTS_URL = "https://newlifephilly.churchcenter.com/announcements";
 export const GROUPS_URL =
   "https://newlifephilly.churchcenter.com/groups/life-groups?enrollment=open_signup%2Crequest_to_join&filter=enrollment";
 export const CALENDAR_URL = "https://newlifephilly.churchcenter.com/calendar?view=gallery";
@@ -122,28 +123,6 @@ export const FIRST_SUNDAY = [
   { title: "Kids are covered", body: "Kids worship with you first, then head to nursery, toddler care, or Kids Church." },
   { title: "We meet upstairs", body: "Someone at the door will walk you to the stairs." },
   { title: "Stay for coffee, or slip out", body: "Both are fine." },
-];
-
-/** Refresh these upcoming events monthly. */
-export const UPCOMING = [
-  {
-    date: "Sun, Oct 4",
-    title: "Communion Sunday",
-    body: "Sunday worship at 10am, and we share communion together.",
-    url: "https://newlifephilly.churchcenter.com/calendar/event/200386417",
-  },
-  {
-    date: "Fri, Oct 9",
-    title: "Life Group with dinner",
-    body: "A meal and real conversation with a group in Cheltenham.",
-    url: "https://newlifephilly.churchcenter.com/calendar/event/237971735",
-  },
-  {
-    date: "Oct 9 to 11",
-    title: "Young Adult Retreat",
-    body: "A weekend away at Camp Men-O-Lan with New Life Young Adults.",
-    url: "https://newlifephilly.churchcenter.com/calendar/event/221183709",
-  },
 ];
 
 export const STEPS = [

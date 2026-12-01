@@ -11,13 +11,12 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { ScenePhotoTint } from "@/components/ScenePhotoTint";
 import {
   ADDRESS_1,
-  CALENDAR_URL,
+  ANNOUNCEMENTS_URL,
   CONNECT_URL,
   FIRST_SUNDAY,
   PHONE,
   PRAYER_URL,
   STEPS,
-  UPCOMING,
   YOUTUBE_LIVE_URL,
 } from "@/lib/site-content";
 import { useReveal } from "@/hooks/use-reveal";
@@ -409,53 +408,24 @@ function Home() {
         </div>
       </section>
 
-      {/* Coming up */}
+      {/* Announcements */}
       <section className="bg-mist py-20 md:py-24">
         <div className="mx-auto max-w-[1240px] px-5 md:px-8">
-          <div data-reveal className="mb-11 text-center">
-            <div className="eyebrow mb-4 text-olive-dark">Coming up</div>
+          <div data-reveal className="text-center">
+            <div className="eyebrow mb-4 text-olive-dark">Announcements</div>
             <h2 className="m-0 font-display text-[clamp(30px,3.2vw,44px)] leading-[1.1] font-bold tracking-[-0.02em] text-navy">
-              What's happening at New Life
+              What's coming up at New Life
             </h2>
             <p className="mt-3 mb-0 text-[17px] leading-[1.55] text-body-soft">
-              Something's always happening. Come to one, or come to them all.
+              The latest announcements from our church family are on our Church Center page.
             </p>
-          </div>
-          <div className="grid gap-5 md:grid-cols-3">
-            {UPCOMING.map((event) => (
-              <article
-                key={event.url}
-                data-reveal
-                className="flex flex-col rounded-2xl border border-hairline bg-white px-7 pt-[30px] pb-8 shadow-[0_2px_14px_rgba(0,0,0,0.04)]"
-              >
-                <span className="w-fit rounded bg-olive px-3 py-1 font-display text-[12px] font-bold text-navy">
-                  {event.date}
-                </span>
-                <h3 className="mt-5 mb-0 font-display text-[20px] font-extrabold text-navy">
-                  {event.title}
-                </h3>
-                <p className="mt-2 mb-0 flex-1 text-[17px] leading-[1.55] text-body-soft">
-                  {event.body}
-                </p>
-                <a
-                  href={event.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-6 w-fit border-b border-olive-dark pb-1 font-display text-[13px] font-bold text-olive-dark uppercase no-underline transition-colors hover:text-navy"
-                >
-                  Details →
-                </a>
-              </article>
-            ))}
-          </div>
-          <div data-reveal className="mt-10 text-center">
             <a
-              href={CALENDAR_URL}
+              href={ANNOUNCEMENTS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="border-b border-olive-dark pb-1 font-display text-[13px] font-bold text-olive-dark uppercase no-underline transition-colors hover:text-navy"
+              className="pill mt-9 inline-block bg-navy-mid px-8 py-[19px] text-[15px] text-background no-underline hover:bg-navy md:px-9"
             >
-              See the full calendar →
+              See announcements →
             </a>
           </div>
         </div>
